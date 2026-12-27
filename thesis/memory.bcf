@@ -2377,19 +2377,24 @@
     <bcf:citekey order="1" intorder="1">slater2009</bcf:citekey>
     <bcf:citekey order="2" intorder="1">klin2002</bcf:citekey>
     <bcf:citekey order="3" intorder="1">mesa2018</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">sohlberg1987effectiveness</bcf:citekey>
-    <bcf:citekey order="5" intorder="1">klin2002</bcf:citekey>
-    <bcf:citekey order="5" intorder="2">chitategmark2016</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">guillon2014</bcf:citekey>
-    <bcf:citekey order="7" intorder="1">ekman1978</bcf:citekey>
-    <bcf:citekey order="8" intorder="1">picard1997</bcf:citekey>
-    <bcf:citekey order="9" intorder="1">openxr</bcf:citekey>
-    <bcf:citekey order="10" intorder="1">metaovr</bcf:citekey>
-    <bcf:citekey order="11" intorder="1">laviola2000</bcf:citekey>
-    <bcf:citekey order="12" intorder="1">gag</bcf:citekey>
-    <bcf:citekey order="13" intorder="1">happe1994</bcf:citekey>
-    <bcf:citekey order="14" intorder="1">davis1983</bcf:citekey>
-    <bcf:citekey order="15" intorder="1">chartjs2023</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">perezfuster2022</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">imotions_brainpower</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">vahabzadeh2018</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">didehbani2016</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">andresen2026</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">sohlberg1987effectiveness</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">klin2002</bcf:citekey>
+    <bcf:citekey order="10" intorder="2">chitategmark2016</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">guillon2014</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">ekman1978</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">picard1997</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">openxr</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">metaovr</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">laviola2000</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">gag</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">happe1994</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">davis1983</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">chartjs2023</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">

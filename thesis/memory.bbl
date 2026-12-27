@@ -138,6 +138,250 @@
       \field{pages}{2486}
       \range{pages}{1}
     \endentry
+    \entry{perezfuster2022}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=8d8ecf8c7568025e9331a958450fea37}{%
+           family={Pérez-Fuster},
+           familyi={P\bibinithyphendelim F\bibinitperiod},
+           given={Patricia},
+           giveni={P\bibinitperiod}}}%
+        {{hash=d2fa32926a876ad10f205e28512c4602}{%
+           family={Herrera},
+           familyi={H\bibinitperiod},
+           given={Gerardo},
+           giveni={G\bibinitperiod}}}%
+        {{hash=09111903166df04ce6211e2f8423eaab}{%
+           family={Kossyvaki},
+           familyi={K\bibinitperiod},
+           given={Lila},
+           giveni={L\bibinitperiod}}}%
+        {{hash=f3e71164dbc92aa966229e50fa6fd536}{%
+           family={Ferrer},
+           familyi={F\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{67a50a3ad2e23f9c110d079efc8d7a62}
+      \strng{fullhash}{7f769266f94751ee5f9b9f52ff2db825}
+      \strng{fullhashraw}{7f769266f94751ee5f9b9f52ff2db825}
+      \strng{bibnamehash}{7f769266f94751ee5f9b9f52ff2db825}
+      \strng{authorbibnamehash}{7f769266f94751ee5f9b9f52ff2db825}
+      \strng{authornamehash}{67a50a3ad2e23f9c110d079efc8d7a62}
+      \strng{authorfullhash}{7f769266f94751ee5f9b9f52ff2db825}
+      \strng{authorfullhashraw}{7f769266f94751ee5f9b9f52ff2db825}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Children}
+      \field{number}{2}
+      \field{title}{{Enhancing Joint Attention Skills in Children on the Autism Spectrum through an Augmented Reality Technology-Mediated Intervention}}
+      \field{volume}{9}
+      \field{year}{2022}
+      \field{pages}{258}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/children9020258
+      \endverb
+    \endentry
+    \entry{imotions_brainpower}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=b24ebc7909749d8a281b55dbe43bdc48}{%
+           family={{iMotions}},
+           familyi={i\bibinitperiod}}}%
+      }
+      \strng{namehash}{b24ebc7909749d8a281b55dbe43bdc48}
+      \strng{fullhash}{b24ebc7909749d8a281b55dbe43bdc48}
+      \strng{fullhashraw}{b24ebc7909749d8a281b55dbe43bdc48}
+      \strng{bibnamehash}{b24ebc7909749d8a281b55dbe43bdc48}
+      \strng{authorbibnamehash}{b24ebc7909749d8a281b55dbe43bdc48}
+      \strng{authornamehash}{b24ebc7909749d8a281b55dbe43bdc48}
+      \strng{authorfullhash}{b24ebc7909749d8a281b55dbe43bdc48}
+      \strng{authorfullhashraw}{b24ebc7909749d8a281b55dbe43bdc48}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://imotions.com/customer-stories/brain-power/}}
+      \field{title}{{Brain Power - Autism Support with Affectiva}}
+      \field{year}{2026}
+    \endentry
+    \entry{vahabzadeh2018}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=9cf1e2c8555de6fede15fd44d1e4d641}{%
+           family={Vahabzadeh},
+           familyi={V\bibinitperiod},
+           given={Arshya},
+           giveni={A\bibinitperiod}}}%
+        {{hash=416da4906a109b102781c8ff1400ae21}{%
+           family={Keshav},
+           familyi={K\bibinitperiod},
+           given={Neha\bibnamedelima U.},
+           giveni={N\bibinitperiod\bibinitdelim U\bibinitperiod}}}%
+        {{hash=0c451b88d860d9bac40a900fa6a58d3a}{%
+           family={Salisbury},
+           familyi={S\bibinitperiod},
+           given={Joseph\bibnamedelima P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=5a028b535e34544eedd7e4852ee7a21a}{%
+           family={Sahin},
+           familyi={S\bibinitperiod},
+           given={Ned\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{536d02d58d38ec1177ac6344f80efca9}
+      \strng{fullhash}{5eb6e36a3830e14226f5262c91ebdaba}
+      \strng{fullhashraw}{5eb6e36a3830e14226f5262c91ebdaba}
+      \strng{bibnamehash}{5eb6e36a3830e14226f5262c91ebdaba}
+      \strng{authorbibnamehash}{5eb6e36a3830e14226f5262c91ebdaba}
+      \strng{authornamehash}{536d02d58d38ec1177ac6344f80efca9}
+      \strng{authorfullhash}{5eb6e36a3830e14226f5262c91ebdaba}
+      \strng{authorfullhashraw}{5eb6e36a3830e14226f5262c91ebdaba}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{JMIR Mental Health}
+      \field{number}{2}
+      \field{title}{{Improvement of Attention-Deficit/Hyperactivity Disorder Symptoms in School-Aged Children, Adolescents, and Young Adults With Autism via a Digital Smartglasses-Based Socioemotional Coaching Aid: Short-Term, Uncontrolled Pilot Study}}
+      \field{volume}{5}
+      \field{year}{2018}
+      \field{pages}{e25}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.2196/mental.9631
+      \endverb
+    \endentry
+    \entry{didehbani2016}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=e9a635f60667a0774a7b3a619b173806}{%
+           family={Didehbani},
+           familyi={D\bibinitperiod},
+           given={Nyaz},
+           giveni={N\bibinitperiod}}}%
+        {{hash=426558683abf1bf8d72a3f53f276243e}{%
+           family={Allen},
+           familyi={A\bibinitperiod},
+           given={Tandra},
+           giveni={T\bibinitperiod}}}%
+        {{hash=1dd0c194c5a82b1e70a2c98d57262baf}{%
+           family={Kandalaft},
+           familyi={K\bibinitperiod},
+           given={Michelle},
+           giveni={M\bibinitperiod}}}%
+        {{hash=850e5f121e2cedb49433c6f637c982ab}{%
+           family={Krawczyk},
+           familyi={K\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=bf236fd9ed8dac109a680025ac756fc2}{%
+           family={Chapman},
+           familyi={C\bibinitperiod},
+           given={Sandra},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{824526c58d6e3027696d73b68432a234}
+      \strng{fullhash}{cdcc9f3c3e3cfd2182dd3bafe4d1ecdd}
+      \strng{fullhashraw}{cdcc9f3c3e3cfd2182dd3bafe4d1ecdd}
+      \strng{bibnamehash}{cdcc9f3c3e3cfd2182dd3bafe4d1ecdd}
+      \strng{authorbibnamehash}{cdcc9f3c3e3cfd2182dd3bafe4d1ecdd}
+      \strng{authornamehash}{824526c58d6e3027696d73b68432a234}
+      \strng{authorfullhash}{cdcc9f3c3e3cfd2182dd3bafe4d1ecdd}
+      \strng{authorfullhashraw}{cdcc9f3c3e3cfd2182dd3bafe4d1ecdd}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers in Human Behavior}
+      \field{title}{{Virtual Reality Social Cognition Training for Children with High Functioning Autism}}
+      \field{volume}{62}
+      \field{year}{2016}
+      \field{pages}{703\bibrangedash 711}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1016/j.chb.2016.04.033
+      \endverb
+    \endentry
+    \entry{andresen2026}{article}{}{}
+      \name{author}{11}{}{%
+        {{hash=dc21c458482eb9b10dfbbfc9d5a2deaf}{%
+           family={Andresen},
+           familyi={A\bibinitperiod},
+           given={Johannes},
+           giveni={J\bibinitperiod}}}%
+        {{hash=edb6f39c5df1be86be42405372c8153a}{%
+           family={Jeppesen},
+           familyi={J\bibinitperiod},
+           given={Alberte\bibnamedelimb C.\bibnamedelimi E.},
+           giveni={A\bibinitperiod\bibinitdelim C\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=dc4632d353483f33ef2c2de350a3d749}{%
+           family={Due},
+           familyi={D\bibinitperiod},
+           given={Anne\bibnamedelima Sofie},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=3a6a359f4dead8b06a794c2be38cd79a}{%
+           family={Mariegaard},
+           familyi={M\bibinitperiod},
+           given={Lise\bibnamedelima Sandvig},
+           giveni={L\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=49fb8547afff08b8ca63aa9839613e74}{%
+           family={Parvaiz},
+           familyi={P\bibinitperiod},
+           given={Rizwan},
+           giveni={R\bibinitperiod}}}%
+        {{hash=fe9d934df47b08286113df6eb43134fc}{%
+           family={Hjorth{ø}j},
+           familyi={H\bibinitperiod},
+           given={Carsten},
+           giveni={C\bibinitperiod}}}%
+        {{hash=1311fbc9802a38ca2153a45f10a3a690}{%
+           family={Pinkham},
+           familyi={P\bibinitperiod},
+           given={Amy\bibnamedelima Elizabeth},
+           giveni={A\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=84e4af7d20e1b19c4c346a698e47634d}{%
+           family={Nordentoft},
+           familyi={N\bibinitperiod},
+           given={Merete},
+           giveni={M\bibinitperiod}}}%
+        {{hash=7591aa50c86e22851f19c6a7902988b4}{%
+           family={Letnar},
+           familyi={L\bibinitperiod},
+           given={Gasper},
+           giveni={G\bibinitperiod}}}%
+        {{hash=146fdc14482c33c963d07dfa5abe8f80}{%
+           family={Jepsen},
+           familyi={J\bibinitperiod},
+           given={Jens\bibnamedelimb Richardt\bibnamedelima M{ø}llegaard},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=68fb890e964656387024f1513665a59e}{%
+           family={Glenth{ø}j},
+           familyi={G\bibinitperiod},
+           given={Louise\bibnamedelima Birkedal},
+           giveni={L\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{231c8b09c89b16001ebc5fa25c8109b5}
+      \strng{fullhash}{2efa6b425974ff17c95c476866c92779}
+      \strng{fullhashraw}{2efa6b425974ff17c95c476866c92779}
+      \strng{bibnamehash}{231c8b09c89b16001ebc5fa25c8109b5}
+      \strng{authorbibnamehash}{231c8b09c89b16001ebc5fa25c8109b5}
+      \strng{authornamehash}{231c8b09c89b16001ebc5fa25c8109b5}
+      \strng{authorfullhash}{2efa6b425974ff17c95c476866c92779}
+      \strng{authorfullhashraw}{2efa6b425974ff17c95c476866c92779}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{JMIR Research Protocols}
+      \field{title}{{The Effect of Virtual Reality--Based Social Cognitive Training for Autistic Adults: Protocol for STEPS (Social Cognitive Training Enhancing Pro-Functional Skills) Randomized Clinical Trial}}
+      \field{volume}{15}
+      \field{year}{2026}
+      \field{pages}{e72854}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.2196/72854
+      \endverb
+    \endentry
     \entry{sohlberg1987effectiveness}{article}{}{}
       \name{author}{2}{}{%
         {{hash=f58a32b96d054ea63c19bcf5fec10d3d}{%
@@ -162,8 +406,8 @@
       \strng{authornamehash}{4fed202279bccfdab829eb5161895a51}
       \strng{authorfullhash}{4fed202279bccfdab829eb5161895a51}
       \strng{authorfullhashraw}{4fed202279bccfdab829eb5161895a51}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of clinical and experimental neuropsychology}
@@ -190,8 +434,8 @@
       \strng{authornamehash}{8cad61241292b252d862f50be3d6be6d}
       \strng{authorfullhash}{8cad61241292b252d862f50be3d6be6d}
       \strng{authorfullhashraw}{8cad61241292b252d862f50be3d6be6d}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Research in Developmental Disabilities}
@@ -235,8 +479,8 @@
       \strng{authornamehash}{524c4d2f79d2ab8444aec561c52b0b06}
       \strng{authorfullhash}{9c8ad4d21b9590c592eae4ad5fef52a3}
       \strng{authorfullhashraw}{9c8ad4d21b9590c592eae4ad5fef52a3}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Neuroscience and Biobehavioral Reviews}
@@ -273,8 +517,8 @@
       \strng{authornamehash}{7c96d5c8319baea6fb804debef7b7748}
       \strng{authorfullhash}{7c96d5c8319baea6fb804debef7b7748}
       \strng{authorfullhashraw}{7c96d5c8319baea6fb804debef7b7748}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Facial Action Coding System: A Technique for the Measurement of Facial Movement}
@@ -302,8 +546,8 @@
       \strng{authornamehash}{7dd0cb6b02efa214ad5f10a28d1241b6}
       \strng{authorfullhash}{7dd0cb6b02efa214ad5f10a28d1241b6}
       \strng{authorfullhashraw}{7dd0cb6b02efa214ad5f10a28d1241b6}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Affective Computing}
@@ -323,8 +567,8 @@
       \strng{authornamehash}{5dbfd58daa08d01e28fb0ec7a08f3ef5}
       \strng{authorfullhash}{5dbfd58daa08d01e28fb0ec7a08f3ef5}
       \strng{authorfullhashraw}{5dbfd58daa08d01e28fb0ec7a08f3ef5}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{OpenXR Specification}
@@ -506,8 +750,8 @@
       \strng{authornamehash}{1bab604765053a38c1f50221d1f4d642}
       \strng{authorfullhash}{1bab604765053a38c1f50221d1f4d642}
       \strng{authorfullhashraw}{1bab604765053a38c1f50221d1f4d642}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.chartjs.org}}

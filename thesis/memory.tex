@@ -494,17 +494,17 @@ Este segundo trabajo se centrará en mejorar el proyecto ya creado, extendiéndo
 
 Tras el desarrollo del videojuego base, quedó presente una limitación estructural inherente al formato de pantalla en dispositivos conocidos como el PC, plataforma de desarrollo de la herramienta.
 La experiencia que se vive en este tipo de formatos es incapaz, por tanto, de replicar con exactitud los estímulos sociales del mundo real.
-Y, justamente, el tema que se trata en estos TFG's requiere de una potencia tecnológica real que sumerja al usuario en el mundo virtual, logrando así una vivencia lo más parecida a la del mundo real.
+Y, justamente, el tema que se trata en este TFG requiere de una potencia tecnológica real que sumerja al usuario en el mundo virtual, logrando así una vivencia lo más parecida a la del mundo real.
 Esto consigue cerrar bastante la brecha entre el entrenamiento virtual y la transferibilidad de las habilidades obtenidas, que si se hiciera con un videojuego normal y corriente.
 Este problema principal es también el que motiva y justifica este segundo trabajo.\\
 
-La principal distinción de este proyecto es la adaptación y portación del juego a la Realidad Virtual.
+La principal distinción de este proyecto es la adaptación y migración del juego a la Realidad Virtual.
 Debido a las limitaciones recién comentadas de los Serious Games convencionales, se ha decidido utilizar las gafas de Realidad Virtual \textbf{Meta Quest Pro}.
 La elección de este hardware no ha sido arbitraria: a diferencia de otros dispositivos de RV orientados al entretenimiento, las Meta Quest Pro integran de forma nativa tecnología de seguimiento ocular y facial, lo que las convierte en una herramienta con un valor clínico directo.
 El \textit{eye-tracking} en particular, permite registrar hacia dónde dirige la atención el usuario durante las escenas sociales, proporcionando al terapeuta información valiosa sobre el entrenamiento realizado por el usuario (es conocido que algunas personas autistas se distraen con facilidad, o presentan TDAH).
 Esto, sumado a la inmersión de 360º que ofrecen las gafas de RV, permite un control total de los estímulos a los que se expone el usuario, algo especialmente relevante en un colectivo con hipersensibilidad sensorial.\\
 
-Por otro lado, la Asociación Asperger de Madrid continúa siendo un pilar fundamental en este segundo proyecto, aportando la validación clínica necesaria para garantizar que las decisiones de diseño respondan las necesidades reales de los usuarios finales y no únicamente criterios técnicos.
+Por otro lado, además de la Asociación Asperger de Madrid, también ha sido un pilar fundamental en este segundo proyecto la aportación de expertos profesionales en Psicología, aportando la validación clínica necesaria para garantizar que las decisiones de diseño respondan las necesidades reales de los usuarios finales y no únicamente criterios técnicos. Prueba de ello es la validación de los cuestionarios sociales escogidos para la evaluación de habilidades sociales en el usuario.
 
 \section{Justificación: Por qué el salto a la Realidad Virtual}
 
@@ -514,7 +514,7 @@ Cuanto mayor es esa correspondencia, mayor es la probabilidad de que las habilid
 \\
 Un videojuego en pantalla, por muy cuidado que esté su diseño, impone una distancia inevitable entre el usuario y la escena.
 El jugador observa la interacción social a través de una ventana rectangular, manipula la cámara con el ratón o el teclado, y permanece consciente en todo momento de que se encuentra delante de un monitor.
-Esa distancia es, paradójicamente, lo que hacía cómodo el primer prototipo, pero también lo que limitaba su alcance: aunque no se trabaje tan profundamente en este proyecto las expresiones corporales, la propia sensación de estar en el mismo mundo que los personajes de la escena hace que el usuario sienta más compromiso con esta y sus alrededores. Las claves sociales más sutiles, de la expresión facial o de la distancia interpersonal, simplemente pierden impacto cuando todo ocurre en un plano bidimensional.\\
+Esa distancia es, paradójicamente, lo que hacía cómodo el primer prototipo, pero también lo que limitaba su alcance: aunque no se trabajen tan profundamente en este proyecto las expresiones corporales de los personajes, la propia sensación de estar en el mismo mundo que los personajes de la escena hace que el usuario sienta más compromiso con esta y sus alrededores. Las claves sociales más sutiles, de la expresión facial o de la distancia interpersonal, simplemente pierden impacto cuando todo ocurre en un plano bidimensional.\\
 \\
 La Realidad Virtual elimina ese límite.
 Al colocar al usuario dentro de la escena, con una inmersión de 360 grados y una correspondencia uno a uno entre el movimiento de su cabeza y el punto de vista virtual, se reproduce con mucha mayor fidelidad la experiencia de estar físicamente presente en una conversación \parencite{slater2009}.
@@ -567,7 +567,7 @@ A partir de los objetivos generales se desglosan los siguientes objetivos espec�
 \subsubsection{Objetivos de diseño}
 
 El salto a la Realidad Virtual no es solo un cambio de dispositivo: obliga al usuario a readaptarse por completo al movimiento, a observar e interactuar dentro de la experiencia.
-Estos objetivos definen ese rediseño, siempre atendiendo al confort y la accesibilidad.
+Estos requisitos definen ese rediseño, siempre atendiendo al confort y la accesibilidad.
 
 \begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.5cm, itemsep=0.4em]
   \item Diseñar un esquema de \textbf{navegación} (locomoción) por el mundo virtual cómodo y seguro, que permita al usuario desplazarse entre las distintas zonas de cada escenario minimizando el riesgo de mareo cinético (\textit{cybersickness}), un factor especialmente crítico en personas con hipersensibilidad sensorial.
@@ -591,16 +591,15 @@ Estos objetivos definen ese rediseño, siempre atendiendo al confort y la accesi
 \section{Metodología}
 
 La metodología de este segundo trabajo mantiene la filosofía del primero: un desarrollo iterativo e incremental, centrado en el usuario y validado de forma continua por la Asociación Asperger de Madrid o tutores.
-Se ha conservado el modelo de ciclos cortos de desarrollo, con reuniones periódicas de revisión en las que se planificaban tareas, se priorizaban funcionalidades y se discutían los problemas surgidos, asegurando que cada nueva incorporación al sistema se evaluara tanto desde el punto de vista técnico como desde el pedagógico.\\
+Se ha conservado el modelo de ciclos cortos de diseño y desarrollo, con reuniones periódicas de revisión en las que se planificaban tareas, se priorizaban funcionalidades y se discutían los problemas surgidos, asegurando que cada nueva incorporación al sistema se evaluara tanto desde el punto de vista técnico como desde el pedagógico.\\
 \\
 No obstante, la naturaleza de esta extensión ha impuesto algunos matices propios.
 El primero es que se trata de un trabajo de \textbf{evolución sobre una base existente}, y no de un desarrollo desde cero.
 Esto ha condicionado la metodología hacia un enfoque de refactorización: cada subsistema heredado del primer trabajo (diálogos, misiones, progreso, persistencia) ha tenido que adaptarse al paradigma de la Realidad Virtual sin romper la arquitectura modular que ya existía, aprovechando que esta había sido diseñada precisamente con esta extensión en mente.
 La buena modularidad del proyecto original ha sido, en este sentido, la mejor decisión posible.\\
 \\
-De cara a herramientas empleadas en la metodología, podemos destacar GitHub, para el control de versiones. En el mismo repositorio que guarda el priumer trabajo,
-se ha creado una rama extra llamada ``vr-integration''. A partir del punto del primer trabajo es desde donde se ha continuado: se han añadido muchas cosas y se han
-quitado también otras, pero en general se ha mantenido, como se comentaba anteriormente, una visión de refactorización y mejora sobre el primer trabajo. Además, destaca también el uso de
+Como soporte para la gestión de la configuración, se ha elegido GitHub, al ser un gestor de versiones robusto y centralizado. En el mismo repositorio que guarda el primer trabajo,
+se ha creado una rama extra llamada ``vr-integration''. A partir del punto del primer trabajo es desde donde se ha continuado; en general, se ha mantenido una visión de refactorización y mejora: se ha adaptado el videojuego y todos los elementos necesarios que lo rodean al entorno de la Realidad Virtual, y se han implementado mejoras gracias al nuevo hardware de Meta, como se observará más adelante. Además, destaca también el uso de
 GitHub Projects, una herramienta de organización de trabajo parecida a la herramienta Jira, integrada en el propio GitHub, que ha permitido ordenar el trabajo cómodamente, estableciendo fechas límite y pudiendo ver todas
 las tareas pendientes en un Backlog, además de actualizarlas y/o modificarlas al gusto. Esta herramienta ha sido clave en la metodología de este segundo trabajo, y ha permitido tener un registro más claro de las tareas que
 se iban completando a lo largo del desarrollo. En esta imagen se puede ver un ejemplo de una de las tareas propuestas.
@@ -609,7 +608,7 @@ se iban completando a lo largo del desarrollo. En esta imagen se puede ver un ej
 
 El segundo matiz es la incorporación de una fase específica de \textbf{pruebas sobre hardware real}.
 A diferencia de un videojuego de PC, una aplicación de Realidad Virtual no puede validarse íntegramente en el editor: el confort, la latencia de los sensores, la legibilidad de las interfaces espaciales o la naturalidad de la locomoción solo se aprecian con las gafas puestas; y, a pesar de que exista una alternativa, como el simulador de Realidad Virtual de Meta, este presentaba problemas en su incorporación con el proyecto, y no representaba fielmente la experiencia real, o directamente no se podía utilizar en ciertas ocasiones.
-Por ello, el ciclo de desarrollo ha intercalado de forma sistemática etapas de implementación en el editor de Unity con etapas de despliegue y prueba en las propias Meta Quest Pro, ajustando los parámetros de confort y de detección biométrica según la experiencia directa.\\
+Por ello, el ciclo de vida del software ha intercalado de forma sistemática etapas de implementación en el editor de Unity con etapas de despliegue y prueba en las propias Meta Quest Pro, ajustando los parámetros de confort y de detección biométrica según la experiencia directa.\\
 \\
 Finalmente, las fases del proyecto han seguido una secuencia cronológica clara: una primera etapa de investigación del estado del arte y de las tecnologías inmersivas; una segunda etapa de migración del núcleo jugable a la Realidad Virtual; una tercera etapa de integración de los sensores biométricos y de los subsistemas nuevos (audio, guía virtual y \textit{logging}); y una etapa final de optimización, pruebas y validación de la experiencia completa con el apoyo de la Asociación.
 
@@ -686,13 +685,13 @@ Hay que destacar que este proyecto está siendo mantenido aún a día de hoy con
 Desde el 2011, han conseguido una mayor precisión en la captura del movimiento gracias a sensores de última generación (específicamente el sensor \textit{Stereolab Zed2i}), se han añadido actividades que trabajan conceptos más complejos, como la permanencia del objeto y la \textbf{atribución de falsas creencias} (Teoría de la Mente), y se ha conseguido ofrecer una amplia personalización, que permite ajustar los reforzadores audiovisuales y el ritmo de aprendizaje para adaptarse a las preferencias sensoriales de cada estudiante.
 
 Para terminar, este proyecto cuenta con una validación científica mediante estudios con niños y niñas con TEA y discapacidad intelectual, demostrando mejoras reales en imitación e interacción social.
-La herramienta ha sido usada en diferentes tesis doctorales, cuyos resultados han sido publicados en revistas científicas especializadas, como el National Institutes of Health.\footnote{\url{https://pubmed.ncbi.nlm.nih.gov/35204977/}}
+La herramienta ha sido usada en diferentes tesis doctorales, cuyos resultados han sido publicados en revistas científicas especializadas, como el National Institutes of Health \cite{perezfuster2022}.
 
   \item \textbf{Brain Power}, o Empowered Brain, es el primer sistema de RA basado en gafas inteligentes dirigido a las personas autistas.
 Fue desarrollado por un equipo de neurocientíficos de la \textbf{Massachusetts Institute of Technology} (MIT) y la \textbf{Universidad de Harvard} en julio de 2016.
 Este proyecto, a diferencia de los anteriores, utiliza gafas inteligentes para su funcionamiento (principalmente Google Glass).
 Esto ofrece una libertad y facilidad al usuario, que tendrá las manos libres y podrá recibir contacto visual directo con otras personas mientras se inunda en la experiencia digital.
-También, utiliza el motor de IA de Affectiva para analizar expresiones faciales y lenguaje corporal en tiempo real, categorizándolos con precisión.\footnote{\url{https://imotions.com/customer-stories/brain-power/}}
+También, utiliza el motor de IA de Affectiva para analizar expresiones faciales y lenguaje corporal en tiempo real, categorizándolos con precisión \cite{imotions_brainpower}.
 
   El sistema funciona como un conjunto de ``juegos'' diseñados para aspectos diferentes:
     \begin{itemize}[leftmargin=1.5cm, labelsep=0.5em, itemsep=0.5em]
@@ -704,7 +703,7 @@ También, utiliza el motor de IA de Affectiva para analizar expresiones faciales
   Además de ofrecer esta experiencia dirigida al usuario, también devuelve información completa sobre el análisis clínico del uso de la herramienta.
 Todos los datos capturados por los sensores, como el acelerómetro, el giroscopio o la cámara, se envían a un portal web donde el terapeuta o tutor puede ver métricas que definen el estrés, la atención y la velocidad de respuesta.
 
-  El proyecto obtuvo un respaldo científico después de haber superado varios ensayos clínicos aprobados por comités de ética publicados en revistas médicas como el \textit{JMIR Mental Health}.\footnote{\url{https://mental.jmir.org/2018/2/e25/}} Los resultados observados determinaron que el uso de la aplicación aportaba mejoras significativas en la \textbf{autoconfianza}, la \textbf{reducción de ansiedad} y en \textbf{reducciones} de los síntomas de TDAH, como la hiperactividad o la impulsividad.
+  El proyecto obtuvo un respaldo científico después de haber superado varios ensayos clínicos aprobados por comités de ética publicados en revistas médicas como el \textit{JMIR Mental Health} \cite{vahabzadeh2018}. Los resultados observados determinaron que el uso de la aplicación aportaba mejoras significativas en la \textbf{autoconfianza}, la \textbf{reducción de ansiedad} y en \textbf{reducciones} de los síntomas de TDAH, como la hiperactividad o la impulsividad.
 Tanto es así, que se ha registrado una reducción de hasta el 90\% en la irritabilidad; una mejora del 80\% en el retraimiento social; y, además, el 89\% de los usuarios toleran el dispositivo perfectamente, incluso aquellos con hipersensibilidad.
 
 \end{enumerate}
@@ -734,7 +733,7 @@ Las escenas planteadas por la aplicación replican situaciones de la vida diaria
 También se probó en adultos, donde 5 de cada 8 experimentaron mejoras significativas en su vida diaria: los resultados demostraron que los pacientes lograban trasladar el coraje y las técnicas aprendidas en la sala a situaciones reales fuera de la terapia.
 
   \item \textbf{Virtual Reality Social Cognition Training} (o \textit{VR-SCT}) es el nombre que tiene la investigación que llevó a cabo el \textbf{Center for BrainHealth} de la Universidad de Texas en Dallas.
-Este proyecto es referencia en materia de entrenamiento de cognición social, que como se ha mencionado, es el conjunto de procesos mentales que permiten percibir, interpretar y responder a las intenciones y comportamientos de los demás.\footnote{\url{https://www.sciencedirect.com/science/article/pii/S0747563216303089}}
+Este proyecto es referencia en materia de entrenamiento de cognición social, que como se ha mencionado, es el conjunto de procesos mentales que permiten percibir, interpretar y responder a las intenciones y comportamientos de los demás \cite{didehbani2016}.
 
   Este proyecto, a diferencia de otros, aporta un enfoque en la capacidad de entender por qué alguien se siente de determinada manera y qué intenciones tiene, lo cual aborda por completo el origen del problema en las personas autistas: la Teoría de la Mente.
 Para lograr este entrenamiento, el usuario experimentará una serie de situaciones comunes en la vida adulta, como una cita a ciegas, una entrevista de trabajo, conversaciones con gente recién conocida o la negociación con un vendedor.
@@ -755,7 +754,7 @@ De ahí el uso de situaciones como invitar a alguien a una fiesta, entrevistas d
 Para empezar, se registraron unos aumentos significativos en materia de Teoría de la Mente y en la escala de responsabilidad social; también, en investigaciones mediante resonancia magnética funcional, se mostraron cambios en las redes neuronales asociadas a la cognición social tras tan solo 10 horas de entrenamiento; y, finalmente, se reportaron mejoras en las relaciones personales y mayor éxito en la obtención de empleo en el mundo real tras las sesiones.
 
     Para terminar, es importante recalcar el impacto de este proyecto.
-Tanto es así, que la herramienta pudo ser utilizada en un ensayo clínico masivo de gran importancia llamado \textbf{STEPS}.\footnote{\url{https://clinicaltrials.gov/study/NCT06438536}} Este ensayo es el más grande del mundo realizado hasta la fecha sobre intervenciones de entrenamiento cognitivo social basado en Realidad Virtual para la población adulta TEA.
+Tanto es así, que la herramienta pudo ser utilizada en un ensayo clínico masivo de gran importancia llamado \textbf{STEPS} \cite{andresen2026}. Este ensayo es el más grande del mundo realizado hasta la fecha sobre intervenciones de entrenamiento cognitivo social basado en Realidad Virtual para la población adulta TEA.
 Su objetivo es demostrar la utilidad de este tipo de herramientas, reclamando la intervención superior que supone, y dejando a un lado la postura que defiende que solo son herramientas complementarias.
 El número total de participantes fueron 140 adultos autistas, todos mayores de 18 años.
 Además, el ensayo fue aleatorizado dividiendo un grupo experimental (que recibe VR-SCT más el tratamiento habitual) y otro grupo tradicional, sin VR-SCT: así quienes miden los resultados no saben qué tratamiento recibió cada persona y se evitan sesgos.
@@ -813,7 +812,7 @@ La inferencia emocional a partir de la expresión facial es un campo activo de i
 Por ello, en este trabajo la computación afectiva no se emplea para diagnosticar ni para etiquetar emociones, sino con un propósito mucho más acotado y seguro: detectar indicios de incomodidad para anteponer el bienestar del usuario.
 Esta delimitación deliberada del alcance se discutirá en mayor profundidad en el capítulo de conclusiones.
 \\\\
-A pesar de haber escasos estudios publicados sobre el uso del reconocimiento facial para estimar el estado emocional del usuario, sí existen algunos otros proyectos de investigación que demuestran la identificación de estados emocionales,
+A pesar de haber escasos estudios publicados sobre el uso del reconocimiento facial para estimar el estado emocional del usuario, sí existen otros proyectos de investigación que demuestran la identificación de estados emocionales,
 como frustración, estrés o ansiedad, a partir de señales fisiológicas recogidas por sensores biométricos. Este es el caso del proyecto titulado \textbf{Online Affect Detection and Adaptation in Robot Assisted Rehabilitation for Children with Autism}, realizado por un equipo de la Vanderbilt University (Nashville, Tennessee, USA) y publicado en 2007, donde entrenaron un clasificador basado en Support Vector Machines (SVM), que aprendía a predecir el nivel de ansiedad y compromiso a partir de
 54 características fisiológicas extraídas de las señales recogidas por el sistema Biopac.
 \\\\
@@ -832,7 +831,7 @@ dando pie a un mejor punto de partida para el entrenamiento de habilidades socia
 \chapter{Diseño, Implementación y Validación del Sistema en Realidad Virtual}
 
 Este capítulo constituye el engranaje principal del trabajo: en él se recorre, de principio a fin, todo el proceso de llevar el videojuego a la Realidad Virtual.
-Se ha organizado en cuatro grandes apartados que siguen el orden natural del desarrollo.
+Se ha organizado en cuatro grandes apartados que siguen el orden natural del ciclo de vida del software.
 
 \section{Diseño y Uso de Activos (Assets)}
 \label{sec:assets}
@@ -892,7 +891,7 @@ Esto ha sido posible ya que los escenarios 3D son estáticos, y se ha podido apl
 \end{enumerate}
 
 Los entornos escogidos han sido: un pabellón, donde el usuario comenzará la serie de misiones en la historia; una cafetería; un teatro; y una oficina.
-Estos cuatro entornos no se han elegido al azar: dan cuerpo a la continuidad de la narrativa detectivesca de la A.A.D.S. (Agencia de Análisis y Decodificación Social) iniciada en el primer trabajo, y todos son espacios cotidianos en los que la comunicación social es frecuente y rica en matices, lo que refuerza la validez ecológica del entrenamiento; a la vez, son suficientemente distintos entre sí como para sostener la variedad y el \textit{engagement} a lo largo de la progresión.
+Estos cuatro entornos no se han elegido al azar: dan cuerpo a la continuidad de la narrativa detectivesca de la A.A.D.S. (Agencia de Análisis y Decodificación Social) iniciada en el primer trabajo, y todos son espacios cotidianos en los que la comunicación social es frecuente y rica en matices, lo que refuerza la validez ecológica del entrenamiento; a la vez, son suficientemente distintos entre sí como para sostener la variedad y el \textit{enganche} a lo largo de la progresión.
 Cada uno reside en su propia escena de Unity, lo que aísla los recursos de cada nivel y evita saturar la memoria del dispositivo, una consideración importante también con el hardware.
 
 \figura{mundo_gimnasio.png}{Vista de uno de los nuevos entornos inmersivos (gimnasio).}{fig:gimnasio}
@@ -939,7 +938,7 @@ Ambos elementos comparten un mismo principio: la información debe estar disponi
 \figura{interfaz_monedas.png}{Indicador de monedas (\textit{SpyCoins}) acompañando al usuario en la zona inferior del campo de visión.}{fig:monedas}
 
 % Antiguo Capitulo 4 (ahora apartado del capítulo de Realidad Virtual)
-\section{Arquitectura del Sistema e Integración Biométrica}
+\section{Arquitectura del Software e Integración Biométrica}
 \label{sec:arquitectura}
 
 Este apartado constituye el núcleo técnico del trabajo.
@@ -1194,7 +1193,7 @@ El bucle de diálogo se detiene en seco y reanuda exactamente donde estaba en cu
 
 El motor de diálogos, además, ha ganado en expresividad respecto al primer trabajo.
 La conversación se sigue modelando como una concatenación de nodos, pero la jerarquía de tipos se ha enriquecido para cubrir los nuevos escenarios: el nodo base (\texttt{DialogueNode}) representa una frase, con su orador, su estado de animación facial y corporal y, ahora, su clip de voz; el \texttt{QuestionNode} añade el enunciado, las opciones, el índice de la respuesta correcta, la categoría de inferencia social a la que pertenece y un campo de \textbf{pista} editable que consume la guía virtual; el \texttt{PostAnswerNode} permite reaccionar al resultado, eligiendo entre un clip de voz para el acierto y otro para el fallo; y el \texttt{InputNode} gestiona la introducción de datos, como el nombre del paciente al inicio.
-Para localizar a cada orador con coste constante, al arrancar la escena se construye un diccionario que asocia el nombre de cada personaje con su animador, evitando búsquedas costosas durante la conversación.\\
+Para localizar a cada personaje en el escenario con coste constante $O(1)$, al arrancar la escena se construye un diccionario que asocia el nombre de cada personaje con su animador, evitando búsquedas costosas durante la conversación.\\
 \\
 Se ha conservado, asimismo, la pedagogía de gestión del error del primer trabajo, adaptándola al audio: ante una pregunta, el usuario dispone de hasta tres intentos; el fallo nunca se comunica de forma explícita ni penalizadora, y solo tras agotar los intentos se revela la respuesta correcta en tono de sugerencia.
 La novedad es que, en cada intento, la voz de la pregunta se reproduce de nuevo, por si el usuario desea volver a escucharla antes de responder.
@@ -1289,16 +1288,16 @@ Para resolverlo de forma robusta, se ha dotado a estos gestores de un mecanismo 
 Esta misma robustez se ha aplicado al cierre de la experiencia: cuando el usuario completa todas las misiones de todos los mundos, el sistema carga automáticamente una escena final de agradecimiento, construida para funcionar correctamente con el \textit{rig} de Realidad Virtual.
 
 % Antiguo Capitulo 6 (ahora apartado del capítulo de Realidad Virtual)
-\section{Pruebas, Validación y Análisis de Datos}
+\section{Pruebas de Verificación y Validación, y Análisis de Datos}
 \label{sec:pruebas}
 
 El perfil de los usuarios finales convierte las pruebas de este proyecto en algo más que una verificación funcional: una caída de fotogramas o una latencia excesiva en los sensores no son aquí meros defectos técnicos, sino potenciales fuentes de mareo y malestar para un colectivo especialmente sensible.
 Este apartado recoge las pruebas de rendimiento sobre el hardware real, la evaluación de la precisión del seguimiento biométrico, el análisis de la experiencia de usuario y, finalmente, se describen los resultados obtenidos en el ensayo autorizado por el Comité Ético de la Universidad Rey Juan Carlos, pudiendo observarse también el formato del informe terapéutico final.
-Conviene aclarar que, sobre la base de las pruebas funcionales y de punta a punta ya validadas en el primer trabajo (el correcto encadenamiento de diálogos, el registro de errores, la progresión entre mundos), esta fase se ha centrado en lo verdaderamente nuevo de la versión 2.0: el comportamiento del hardware inmersivo, la fiabilidad de los sensores biométricos y el confort de la experiencia.
+Conviene aclarar que, sobre la base de las pruebas funcionales y pruebas extremo a extremo ya validadas en el primer trabajo (el correcto encadenamiento de diálogos, el registro de errores, la progresión entre mundos), esta fase se ha centrado en lo verdaderamente nuevo de la versión 2.0: el comportamiento del hardware inmersivo, la fiabilidad de los sensores biométricos y el confort de la experiencia.
 
 \subsection{Pruebas de rendimiento: Tasa de refresco y latencia de sensores}
 
-La primera batería de pruebas se centró en garantizar que la aplicación rinde dentro del exigente presupuesto del modo \textit{standalone} de las Quest Pro.
+La primera batería de pruebas se centró en garantizar que la aplicación rinde dentro de los requisitos no funcionales de consumo de procesado que se exigen para el modelo de las Quest Pro.
 Se monitorizaron los siguientes aspectos:
 
 \begin{enumerate}[label=\textbf{\arabic*.}, leftmargin=1.5cm, itemsep=0.5em]
@@ -1343,13 +1342,13 @@ Para ello, el ensayo está estructurado en cuatro partes:
   Los cuestionarios recogidos fueron clasificados en un excel por su dominio principal; la edad de los usuarios con los que se probó; el formato; coste; si existía alguna traducción o validación al español; cómo se podía conseguir el cuestionario (contacto); y algunos comentarios extra.
   Tras descartar los cuestionarios de pago y aquellos que tampoco estaban completamente alineados con la interpretabilidad social, se decidió, en conjunto con Celia Nogales, Doctora en Psicología y actual docente de la Universidad Rey Juan Carlos, que los cuestionarios relevantes para el ensayo serían ``Historias Extrañas de Happé (1994)'' \parencite{happe1994} y algunas preguntas específicamente seleccionadas de ``Interpersonal Reactivity Index'' \parencite{davis1983}.
   Estos serán los cuestionarios sobre habilidades sociales que completarán los usuarios antes de comenzar su experiencia en el juego.
-  \item \textbf{Prueba del videojuego:} el usuario probarán el juego de comienzo a fin, experimentando el flujo final tal y como se ha descrito en capítulos anteriores.
+  \item \textbf{Prueba del videojuego:} el usuario probará el juego de comienzo a fin, experimentando el flujo final tal y como se ha descrito en capítulos anteriores.
   \item \textbf{Cuestionario social post-videojuego:} el usuario responderá de nuevo al mismo cuestionario social que se le presentó al inicio del ensayo, ahora habiendo entrenado sus habilidades sociales con una sesión del videojuego.
   \item \textbf{Cuestionarios de usabilidad y aspectos generales del videojuego:} el usuario deberá responder a dos cuestionarios adicionales sobre la usabilidad y aspectos generales del videojuego: el ``System Usability Scale'', cuestionario estandarizado sobre usabilidad; y un cuestionario subjetivo de creación propia en escala Likert.
   Gracias a estos cuestionarios, se podrá saber qué aspectos son mejorables en cuanto a la propia experiencia del videojuego, su usabilidad y añadidos extra que podrían implementarse de cara a trabajos futuros.
 \end{enumerate}
 
-\figura{excel_cuestionarios.png}{Excel con los 15 cuestionarios iniciales recogidos. En rojo los que no eran gratuitos, en verde los finalmente escogidos.}{fig:cuestionarios}
+\figura{excel_cuestionarios.png}{Excel con los 15 cuestionarios iniciales recogidos. En verde los gratuitos, en rojo los de pago.}{fig:cuestionarios}
 
 Las pruebas realizadas gracias a los ensayos permitieron confirmar varios aciertos de diseño y, también, recoger los puntos negativos:
 

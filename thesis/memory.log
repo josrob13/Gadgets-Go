@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.27)  17 NOV 2026 19:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.27)  27 DEC 2026 18:40
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1198,183 +1198,178 @@ LaTeX Info: Redefining \sptext on input line 551.
 LaTeX Info: Redefining \. on input line 551.
 LaTeX Info: Redefining \% on input line 551.
 [8]
-LaTeX Info: Redefining \sptext on input line 560.
-LaTeX Info: Redefining \. on input line 560.
-LaTeX Info: Redefining \% on input line 560.
+LaTeX Info: Redefining \sptext on input line 559.
+LaTeX Info: Redefining \. on input line 559.
+LaTeX Info: Redefining \% on input line 559.
  [9]
 LaTeX Info: Redefining \sptext on input line 583.
 LaTeX Info: Redefining \. on input line 583.
 LaTeX Info: Redefining \% on input line 583.
  [10]
-Underfull \hbox (badness 10000) in paragraph at lines 593--607
+Underfull \hbox (badness 10000) in paragraph at lines 593--606
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 593--607
+Underfull \hbox (badness 10000) in paragraph at lines 593--606
 
  []
 
-LaTeX Info: Redefining \sptext on input line 607.
-LaTeX Info: Redefining \. on input line 607.
-LaTeX Info: Redefining \% on input line 607.
+LaTeX Info: Redefining \sptext on input line 606.
+LaTeX Info: Redefining \. on input line 606.
+LaTeX Info: Redefining \% on input line 606.
 [11]
 <images/use_of_github_projects.png, id=419, 941.01563pt x 441.90094pt>
 File: images/use_of_github_projects.png Graphic file (type png)
 <use images/use_of_github_projects.png>
-Package pdftex.def Info: images/use_of_github_projects.png  used on input line 608.
+Package pdftex.def Info: images/use_of_github_projects.png  used on input line 607.
 (pdftex.def)             Requested size: 350.43935pt x 164.56615pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 610--615
+Underfull \hbox (badness 10000) in paragraph at lines 609--614
 
  []
 
-LaTeX Info: Redefining \sptext on input line 615.
-LaTeX Info: Redefining \. on input line 615.
-LaTeX Info: Redefining \% on input line 615.
+LaTeX Info: Redefining \sptext on input line 614.
+LaTeX Info: Redefining \. on input line 614.
+LaTeX Info: Redefining \% on input line 614.
 [12 <./images/use_of_github_projects.png>]
-LaTeX Info: Redefining \sptext on input line 635.
-LaTeX Info: Redefining \. on input line 635.
-LaTeX Info: Redefining \% on input line 635.
+LaTeX Info: Redefining \sptext on input line 634.
+LaTeX Info: Redefining \. on input line 634.
+LaTeX Info: Redefining \% on input line 634.
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.635 \chapter
+l.634 \chapter
               {Estado del Arte y Tecnologías Inmersivas} [1]
 Cap\'{\i }tulo 2.
 
-Underfull \hbox (badness 10000) in paragraph at lines 643--654
+Underfull \hbox (badness 10000) in paragraph at lines 642--653
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 643--654
+Underfull \hbox (badness 10000) in paragraph at lines 642--653
 
  []
 
 [2
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 657--662
+Underfull \hbox (badness 10000) in paragraph at lines 656--661
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 664--675
+Underfull \hbox (badness 10000) in paragraph at lines 663--674
 
  []
 
-LaTeX Info: Redefining \sptext on input line 675.
-LaTeX Info: Redefining \. on input line 675.
-LaTeX Info: Redefining \% on input line 675.
+LaTeX Info: Redefining \sptext on input line 674.
+LaTeX Info: Redefining \. on input line 674.
+LaTeX Info: Redefining \% on input line 674.
 [3]
-LaTeX Info: Redefining \sptext on input line 687.
-LaTeX Info: Redefining \. on input line 687.
-LaTeX Info: Redefining \% on input line 687.
+LaTeX Info: Redefining \sptext on input line 686.
+LaTeX Info: Redefining \. on input line 686.
+LaTeX Info: Redefining \% on input line 686.
  [4]
-LaTeX Font Info:    Font shape `OT1/zi4/m/n' will be
-(Font)              scaled to size 10.0pt on input line 689.
-LaTeX Info: Redefining \sptext on input line 706.
-LaTeX Info: Redefining \. on input line 706.
-LaTeX Info: Redefining \% on input line 706.
+LaTeX Info: Redefining \sptext on input line 708.
+LaTeX Info: Redefining \. on input line 708.
+LaTeX Info: Redefining \% on input line 708.
  [5]
-Underfull \hbox (badness 10000) in paragraph at lines 714--719
+Underfull \hbox (badness 10000) in paragraph at lines 713--718
 
  []
 
-LaTeX Info: Redefining \sptext on input line 728.
-LaTeX Info: Redefining \. on input line 728.
-LaTeX Info: Redefining \% on input line 728.
+LaTeX Info: Redefining \sptext on input line 731.
+LaTeX Info: Redefining \. on input line 731.
+LaTeX Info: Redefining \% on input line 731.
 [6]
-Overfull \hbox (5.40775pt too wide) in paragraph at lines 736--738
+Overfull \hbox (5.40775pt too wide) in paragraph at lines 735--737
 \OT1/cmr/m/n/12 bre que tie-ne la in-ves-ti-ga-ci^^Son que llev^^So a ca-bo el \OT1/cmr/bx/n/12 Cen-ter for BrainHealth
  []
 
-LaTeX Info: Redefining \sptext on input line 745.
-LaTeX Info: Redefining \. on input line 745.
-LaTeX Info: Redefining \% on input line 745.
+LaTeX Info: Redefining \sptext on input line 747.
+LaTeX Info: Redefining \. on input line 747.
+LaTeX Info: Redefining \% on input line 747.
 [7]
-Overfull \hbox (1.58766pt too wide) in paragraph at lines 748--749
+Overfull \hbox (1.58766pt too wide) in paragraph at lines 747--748
 []\OT1/cmr/bx/n/12 Reconocimiento de Emo-cio-nes\OT1/cmr/m/n/12 , don-de el usua-rio de-ber^^Sa iden-
  []
 
-LaTeX Info: Redefining \sptext on input line 766.
-LaTeX Info: Redefining \. on input line 766.
-LaTeX Info: Redefining \% on input line 766.
+LaTeX Info: Redefining \sptext on input line 765.
+LaTeX Info: Redefining \. on input line 765.
+LaTeX Info: Redefining \% on input line 765.
 [8]
-Overfull \hbox (8.4925pt too wide) in paragraph at lines 775--775
+Overfull \hbox (8.4925pt too wide) in paragraph at lines 774--774
 []\OT1/cmr/bx/n/14.4 Atenci^^Son Sos-te-ni-da y Eye-tracking (se-gui-mien-to ocu-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 777--791
+Underfull \hbox (badness 10000) in paragraph at lines 776--790
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 777--791
+Underfull \hbox (badness 10000) in paragraph at lines 776--790
 
  []
 
-LaTeX Info: Redefining \sptext on input line 791.
-LaTeX Info: Redefining \. on input line 791.
-LaTeX Info: Redefining \% on input line 791.
+LaTeX Info: Redefining \sptext on input line 790.
+LaTeX Info: Redefining \. on input line 790.
+LaTeX Info: Redefining \% on input line 790.
 [9]
-Underfull \hbox (badness 10000) in paragraph at lines 794--800
+Underfull \hbox (badness 10000) in paragraph at lines 793--799
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 803--830
+Underfull \hbox (badness 10000) in paragraph at lines 802--829
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 803--830
+Underfull \hbox (badness 10000) in paragraph at lines 802--829
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 803--830
+Underfull \hbox (badness 10000) in paragraph at lines 802--829
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 803--830
+Underfull \hbox (badness 10000) in paragraph at lines 802--829
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 803--830
+Underfull \hbox (badness 10000) in paragraph at lines 802--829
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 803--830
+Underfull \hbox (badness 10000) in paragraph at lines 802--829
 
  []
 
-
+LaTeX Info: Redefining \sptext on input line 829.
+LaTeX Info: Redefining \. on input line 829.
+LaTeX Info: Redefining \% on input line 829.
+[10]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 830.
-LaTeX Info: Redefining \. on input line 830.
-LaTeX Info: Redefining \% on input line 830.
- [10]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-LaTeX Info: Redefining \sptext on input line 830.
-LaTeX Info: Redefining \. on input line 830.
-LaTeX Info: Redefining \% on input line 830.
+LaTeX Info: Redefining \sptext on input line 829.
+LaTeX Info: Redefining \. on input line 829.
+LaTeX Info: Redefining \% on input line 829.
  [11]
-LaTeX Info: Redefining \sptext on input line 832.
-LaTeX Info: Redefining \. on input line 832.
-LaTeX Info: Redefining \% on input line 832.
+LaTeX Info: Redefining \sptext on input line 831.
+LaTeX Info: Redefining \. on input line 831.
+LaTeX Info: Redefining \% on input line 831.
  [12]
 Cap\'{\i }tulo 3.
 
-Underfull \hbox (badness 10000) in paragraph at lines 847--851
+Underfull \hbox (badness 10000) in paragraph at lines 846--850
 
  []
 
@@ -1384,537 +1379,554 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [13
 
 ]
-<images/comparacion_modelos_tfg.png, id=516, 582.67688pt x 384.6872pt>
+<images/comparacion_modelos_tfg.png, id=509, 582.67688pt x 384.6872pt>
 File: images/comparacion_modelos_tfg.png Graphic file (type png)
 <use images/comparacion_modelos_tfg.png>
-Package pdftex.def Info: images/comparacion_modelos_tfg.png  used on input line 864.
+Package pdftex.def Info: images/comparacion_modelos_tfg.png  used on input line 863.
 (pdftex.def)             Requested size: 350.43935pt x 231.36586pt.
-LaTeX Info: Redefining \sptext on input line 865.
-LaTeX Info: Redefining \. on input line 865.
-LaTeX Info: Redefining \% on input line 865.
+LaTeX Info: Redefining \sptext on input line 864.
+LaTeX Info: Redefining \. on input line 864.
+LaTeX Info: Redefining \% on input line 864.
  [14]
-Underfull \hbox (badness 10000) in paragraph at lines 866--872
+Underfull \hbox (badness 10000) in paragraph at lines 865--871
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 875--883
+Underfull \hbox (badness 10000) in paragraph at lines 874--882
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 875--883
+Underfull \hbox (badness 10000) in paragraph at lines 874--882
 
  []
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 883.
-LaTeX Info: Redefining \. on input line 883.
-LaTeX Info: Redefining \% on input line 883.
+LaTeX Info: Redefining \sptext on input line 882.
+LaTeX Info: Redefining \. on input line 882.
+LaTeX Info: Redefining \% on input line 882.
  [15 <./images/comparacion_modelos_tfg.png>]
-LaTeX Info: Redefining \sptext on input line 892.
-LaTeX Info: Redefining \. on input line 892.
-LaTeX Info: Redefining \% on input line 892.
+LaTeX Info: Redefining \sptext on input line 891.
+LaTeX Info: Redefining \. on input line 891.
+LaTeX Info: Redefining \% on input line 891.
  [16]
-<images/mundo_gimnasio.png, id=538, 682.04813pt x 379.4175pt>
+<images/mundo_gimnasio.png, id=531, 682.04813pt x 379.4175pt>
 File: images/mundo_gimnasio.png Graphic file (type png)
 <use images/mundo_gimnasio.png>
-Package pdftex.def Info: images/mundo_gimnasio.png  used on input line 898.
+Package pdftex.def Info: images/mundo_gimnasio.png  used on input line 897.
 (pdftex.def)             Requested size: 350.43935pt x 194.94771pt.
-<images/draw_calls.png, id=539, 814.54312pt x 517.935pt>
+<images/draw_calls.png, id=532, 814.54312pt x 517.935pt>
 File: images/draw_calls.png Graphic file (type png)
 <use images/draw_calls.png>
-Package pdftex.def Info: images/draw_calls.png  used on input line 900.
+Package pdftex.def Info: images/draw_calls.png  used on input line 899.
 (pdftex.def)             Requested size: 350.43935pt x 222.82625pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 901.
-LaTeX Info: Redefining \. on input line 901.
-LaTeX Info: Redefining \% on input line 901.
+LaTeX Info: Redefining \sptext on input line 900.
+LaTeX Info: Redefining \. on input line 900.
+LaTeX Info: Redefining \% on input line 900.
  [17 <./images/mundo_gimnasio.png>]
-<images/robi_jefe.png, id=545, 657.95813pt x 378.66469pt>
+<images/robi_jefe.png, id=538, 657.95813pt x 378.66469pt>
 File: images/robi_jefe.png Graphic file (type png)
 <use images/robi_jefe.png>
-Package pdftex.def Info: images/robi_jefe.png  used on input line 907.
+Package pdftex.def Info: images/robi_jefe.png  used on input line 906.
 (pdftex.def)             Requested size: 350.43935pt x 201.68513pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 908.
-LaTeX Info: Redefining \. on input line 908.
-LaTeX Info: Redefining \% on input line 908.
+LaTeX Info: Redefining \sptext on input line 907.
+LaTeX Info: Redefining \. on input line 907.
+LaTeX Info: Redefining \% on input line 907.
  [18 <./images/draw_calls.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 911--916
+Underfull \hbox (badness 10000) in paragraph at lines 910--915
 
  []
 
-LaTeX Info: Redefining \sptext on input line 921.
-LaTeX Info: Redefining \. on input line 921.
-LaTeX Info: Redefining \% on input line 921.
+LaTeX Info: Redefining \sptext on input line 920.
+LaTeX Info: Redefining \. on input line 920.
+LaTeX Info: Redefining \% on input line 920.
 [19 <./images/robi_jefe.png>]
-<images/panel_diegetico.png, id=560, 645.91313pt x 382.42876pt>
+<images/panel_diegetico.png, id=553, 645.91313pt x 382.42876pt>
 File: images/panel_diegetico.png Graphic file (type png)
 <use images/panel_diegetico.png>
-Package pdftex.def Info: images/panel_diegetico.png  used on input line 927.
+Package pdftex.def Info: images/panel_diegetico.png  used on input line 926.
 (pdftex.def)             Requested size: 350.43935pt x 207.48296pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 929--938
+Underfull \hbox (badness 10000) in paragraph at lines 928--937
 
  []
 
-LaTeX Info: Redefining \sptext on input line 938.
-LaTeX Info: Redefining \. on input line 938.
-LaTeX Info: Redefining \% on input line 938.
+LaTeX Info: Redefining \sptext on input line 937.
+LaTeX Info: Redefining \. on input line 937.
+LaTeX Info: Redefining \% on input line 937.
 [20 <./images/panel_diegetico.png>]
-<images/interfaz_monedas.png, id=568, 595.47469pt x 446.41782pt>
+<images/interfaz_monedas.png, id=561, 595.47469pt x 446.41782pt>
 File: images/interfaz_monedas.png Graphic file (type png)
 <use images/interfaz_monedas.png>
-Package pdftex.def Info: images/interfaz_monedas.png  used on input line 939.
+Package pdftex.def Info: images/interfaz_monedas.png  used on input line 938.
 (pdftex.def)             Requested size: 350.43935pt x 262.71666pt.
 
-Overfull \hbox (45.77916pt too wide) in paragraph at lines 942--942
-[]\OT1/cmr/bx/n/17.28 Arquitectura del Sis-te-ma e In-te-gra-ci^^Son Biom^^Setri-
+Overfull \hbox (53.0711pt too wide) in paragraph at lines 941--941
+[]\OT1/cmr/bx/n/17.28 Arquitectura del Soft-wa-re e In-te-gra-ci^^Son Biom^^Setri-
  []
 
-LaTeX Info: Redefining \sptext on input line 948.
-LaTeX Info: Redefining \. on input line 948.
-LaTeX Info: Redefining \% on input line 948.
+LaTeX Info: Redefining \sptext on input line 947.
+LaTeX Info: Redefining \. on input line 947.
+LaTeX Info: Redefining \% on input line 947.
 [21 <./images/interfaz_monedas.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 953--978
+Underfull \hbox (badness 10000) in paragraph at lines 952--977
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 953--978
+Underfull \hbox (badness 10000) in paragraph at lines 952--977
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 953--978
+Underfull \hbox (badness 10000) in paragraph at lines 952--977
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 953--978
+Underfull \hbox (badness 10000) in paragraph at lines 952--977
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 953--978
+Underfull \hbox (badness 10000) in paragraph at lines 952--977
 
  []
 
-LaTeX Info: Redefining \sptext on input line 978.
-LaTeX Info: Redefining \. on input line 978.
-LaTeX Info: Redefining \% on input line 978.
+LaTeX Info: Redefining \sptext on input line 977.
+LaTeX Info: Redefining \. on input line 977.
+LaTeX Info: Redefining \% on input line 977.
 [22]
-Overfull \hbox (14.47449pt too wide) in paragraph at lines 987--989
+Overfull \hbox (14.47449pt too wide) in paragraph at lines 986--988
 \OT1/zi4/m/n/12 OVRCameraRig\OT1/cmr/m/n/12 , que pro-por-cio-na los an-cla-jes de la ca-be-za (\OT1/zi4/m/n/12 centerEyeAnchor\OT1/cmr/m/n/12 )
  []
 
-LaTeX Info: Redefining \sptext on input line 989.
-LaTeX Info: Redefining \. on input line 989.
-LaTeX Info: Redefining \% on input line 989.
+LaTeX Info: Redefining \sptext on input line 988.
+LaTeX Info: Redefining \. on input line 988.
+LaTeX Info: Redefining \% on input line 988.
 [23]
-Underfull \hbox (badness 10000) in paragraph at lines 993--998
+Underfull \hbox (badness 10000) in paragraph at lines 992--997
 
  []
 
-<images/meta_sdk_hierarchy.png, id=588, 265.74281pt x 191.9672pt>
+<images/meta_sdk_hierarchy.png, id=581, 265.74281pt x 191.9672pt>
 File: images/meta_sdk_hierarchy.png Graphic file (type png)
 <use images/meta_sdk_hierarchy.png>
-Package pdftex.def Info: images/meta_sdk_hierarchy.png  used on input line 999.
+Package pdftex.def Info: images/meta_sdk_hierarchy.png  used on input line 998.
 (pdftex.def)             Requested size: 350.43935pt x 253.17192pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1000.
-LaTeX Info: Redefining \. on input line 1000.
-LaTeX Info: Redefining \% on input line 1000.
+LaTeX Info: Redefining \sptext on input line 999.
+LaTeX Info: Redefining \. on input line 999.
+LaTeX Info: Redefining \% on input line 999.
  [24]
-LaTeX Info: Redefining \sptext on input line 1015.
-LaTeX Info: Redefining \. on input line 1015.
-LaTeX Info: Redefining \% on input line 1015.
+LaTeX Info: Redefining \sptext on input line 1014.
+LaTeX Info: Redefining \. on input line 1014.
+LaTeX Info: Redefining \% on input line 1014.
  [25 <./images/meta_sdk_hierarchy.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1022--1040
+Underfull \hbox (badness 10000) in paragraph at lines 1021--1039
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1022--1040
+Underfull \hbox (badness 10000) in paragraph at lines 1021--1039
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1022--1040
+Underfull \hbox (badness 10000) in paragraph at lines 1021--1039
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1022--1040
+Underfull \hbox (badness 10000) in paragraph at lines 1021--1039
 
  []
 
-LaTeX Info: Redefining \sptext on input line 1040.
-LaTeX Info: Redefining \. on input line 1040.
-LaTeX Info: Redefining \% on input line 1040.
+LaTeX Info: Redefining \sptext on input line 1039.
+LaTeX Info: Redefining \. on input line 1039.
+LaTeX Info: Redefining \% on input line 1039.
 [26]
-<images/./diagrams/EyeTracking.drawio.png, id=610, 1537.745pt x 1216.545pt>
+<images/./diagrams/EyeTracking.drawio.png, id=603, 1537.745pt x 1216.545pt>
 File: images/./diagrams/EyeTracking.drawio.png Graphic file (type png)
 <use images/./diagrams/EyeTracking.drawio.png>
-Package pdftex.def Info: images/./diagrams/EyeTracking.drawio.png  used on input line 1041.
+Package pdftex.def Info: images/./diagrams/EyeTracking.drawio.png  used on input line 1040.
 (pdftex.def)             Requested size: 350.43935pt x 277.23778pt.
 
 
 LaTeX Font Warning: Font shape `OT1/zi4/m/it' undefined
-(Font)              using `OT1/zi4/m/n' instead on input line 1041.
+(Font)              using `OT1/zi4/m/n' instead on input line 1040.
 
 LaTeX Font Info:    Font shape `OT1/zi4/m/n' will be
-(Font)              scaled to size 10.95pt on input line 1041.
+(Font)              scaled to size 10.95pt on input line 1040.
 LaTeX Font Info:    Font shape `OT1/zi4/m/it' will be
-(Font)              scaled to size 10.95pt on input line 1041.
+(Font)              scaled to size 10.95pt on input line 1040.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1042.
-LaTeX Info: Redefining \. on input line 1042.
-LaTeX Info: Redefining \% on input line 1042.
+LaTeX Info: Redefining \sptext on input line 1041.
+LaTeX Info: Redefining \. on input line 1041.
+LaTeX Info: Redefining \% on input line 1041.
  [27]
-<images/highlight_frame.png, id=615, 557.83406pt x 380.17032pt>
+<images/highlight_frame.png, id=608, 557.83406pt x 380.17032pt>
 File: images/highlight_frame.png Graphic file (type png)
 <use images/highlight_frame.png>
-Package pdftex.def Info: images/highlight_frame.png  used on input line 1043.
+Package pdftex.def Info: images/highlight_frame.png  used on input line 1042.
 (pdftex.def)             Requested size: 350.43935pt x 238.83566pt.
 
 Underfull \vbox (badness 2894) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1049.
-LaTeX Info: Redefining \. on input line 1049.
-LaTeX Info: Redefining \% on input line 1049.
+LaTeX Info: Redefining \sptext on input line 1048.
+LaTeX Info: Redefining \. on input line 1048.
+LaTeX Info: Redefining \% on input line 1048.
  [28 <./images/./diagrams/EyeTracking.drawio.png> <./images/highlight_frame.png>]
-LaTeX Info: Redefining \sptext on input line 1068.
-LaTeX Info: Redefining \. on input line 1068.
-LaTeX Info: Redefining \% on input line 1068.
+LaTeX Info: Redefining \sptext on input line 1067.
+LaTeX Info: Redefining \. on input line 1067.
+LaTeX Info: Redefining \% on input line 1067.
  [29]
-<images/./diagrams/facetracking.drawio.png, id=629, 2009.5075pt x 1376.14125pt>
+<images/./diagrams/facetracking.drawio.png, id=622, 2009.5075pt x 1376.14125pt>
 File: images/./diagrams/facetracking.drawio.png Graphic file (type png)
 <use images/./diagrams/facetracking.drawio.png>
-Package pdftex.def Info: images/./diagrams/facetracking.drawio.png  used on input line 1069.
+Package pdftex.def Info: images/./diagrams/facetracking.drawio.png  used on input line 1068.
 (pdftex.def)             Requested size: 350.43935pt x 239.9674pt.
-LaTeX Info: Redefining \sptext on input line 1080.
-LaTeX Info: Redefining \. on input line 1080.
-LaTeX Info: Redefining \% on input line 1080.
+LaTeX Info: Redefining \sptext on input line 1079.
+LaTeX Info: Redefining \. on input line 1079.
+LaTeX Info: Redefining \% on input line 1079.
  [30 <./images/./diagrams/facetracking.drawio.png>]
-<images/discomfort_panel.png, id=637, 613.54219pt x 378.66469pt>
+<images/discomfort_panel.png, id=630, 613.54219pt x 378.66469pt>
 File: images/discomfort_panel.png Graphic file (type png)
 <use images/discomfort_panel.png>
-Package pdftex.def Info: images/discomfort_panel.png  used on input line 1089.
+Package pdftex.def Info: images/discomfort_panel.png  used on input line 1088.
 (pdftex.def)             Requested size: 350.43935pt x 216.28601pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1096.
-LaTeX Info: Redefining \. on input line 1096.
-LaTeX Info: Redefining \% on input line 1096.
+LaTeX Info: Redefining \sptext on input line 1095.
+LaTeX Info: Redefining \. on input line 1095.
+LaTeX Info: Redefining \% on input line 1095.
  [31 <./images/discomfort_panel.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1099--1103
+Underfull \hbox (badness 10000) in paragraph at lines 1098--1102
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1118--1146
+Underfull \hbox (badness 10000) in paragraph at lines 1117--1145
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1118--1146
+Underfull \hbox (badness 10000) in paragraph at lines 1117--1145
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1118--1146
+Underfull \hbox (badness 10000) in paragraph at lines 1117--1145
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1118--1146
+Underfull \hbox (badness 10000) in paragraph at lines 1117--1145
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1118--1146
+Underfull \hbox (badness 10000) in paragraph at lines 1117--1145
 
  []
 
-LaTeX Info: Redefining \sptext on input line 1146.
-LaTeX Info: Redefining \. on input line 1146.
-LaTeX Info: Redefining \% on input line 1146.
+LaTeX Info: Redefining \sptext on input line 1145.
+LaTeX Info: Redefining \. on input line 1145.
+LaTeX Info: Redefining \% on input line 1145.
 [32]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1146.
-LaTeX Info: Redefining \. on input line 1146.
-LaTeX Info: Redefining \% on input line 1146.
+LaTeX Info: Redefining \sptext on input line 1145.
+LaTeX Info: Redefining \. on input line 1145.
+LaTeX Info: Redefining \% on input line 1145.
  [33]
-Overfull \hbox (8.31958pt too wide) in paragraph at lines 1148--1153
+Overfull \hbox (8.31958pt too wide) in paragraph at lines 1147--1152
 \OT1/cmr/m/n/12 JSON, y a con-ti-nua-ci^^Son in-vo-ca a \OT1/zi4/m/n/12 SaveSystem.ExportTherapistReports()\OT1/cmr/m/n/12 ,
  []
 
-LaTeX Info: Redefining \sptext on input line 1153.
-LaTeX Info: Redefining \. on input line 1153.
-LaTeX Info: Redefining \% on input line 1153.
+LaTeX Info: Redefining \sptext on input line 1152.
+LaTeX Info: Redefining \. on input line 1152.
+LaTeX Info: Redefining \% on input line 1152.
 [34]
-<images/./diagrams/persistence_flow1.drawio.png, id=663, 1467.4825pt x 1487.5575pt>
+<images/./diagrams/persistence_flow1.drawio.png, id=656, 1467.4825pt x 1487.5575pt>
 File: images/./diagrams/persistence_flow1.drawio.png Graphic file (type png)
 <use images/./diagrams/persistence_flow1.drawio.png>
-Package pdftex.def Info: images/./diagrams/persistence_flow1.drawio.png  used on input line 1166.
+Package pdftex.def Info: images/./diagrams/persistence_flow1.drawio.png  used on input line 1165.
 (pdftex.def)             Requested size: 350.43935pt x 355.22794pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1167.
-LaTeX Info: Redefining \. on input line 1167.
-LaTeX Info: Redefining \% on input line 1167.
+LaTeX Info: Redefining \sptext on input line 1166.
+LaTeX Info: Redefining \. on input line 1166.
+LaTeX Info: Redefining \% on input line 1166.
  [35]
-<images/./diagrams/persistence_part2.drawio.png, id=670, 1467.4825pt x 1274.7625pt>
+<images/./diagrams/persistence_part2.drawio.png, id=663, 1467.4825pt x 1274.7625pt>
 File: images/./diagrams/persistence_part2.drawio.png Graphic file (type png)
 <use images/./diagrams/persistence_part2.drawio.png>
-Package pdftex.def Info: images/./diagrams/persistence_part2.drawio.png  used on input line 1168.
+Package pdftex.def Info: images/./diagrams/persistence_part2.drawio.png  used on input line 1167.
 (pdftex.def)             Requested size: 350.43935pt x 304.4126pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1169.
-LaTeX Info: Redefining \. on input line 1169.
-LaTeX Info: Redefining \% on input line 1169.
+LaTeX Info: Redefining \sptext on input line 1168.
+LaTeX Info: Redefining \. on input line 1168.
+LaTeX Info: Redefining \% on input line 1168.
  [36 <./images/./diagrams/persistence_flow1.drawio.png>]
-LaTeX Info: Redefining \sptext on input line 1182.
-LaTeX Info: Redefining \. on input line 1182.
-LaTeX Info: Redefining \% on input line 1182.
+LaTeX Info: Redefining \sptext on input line 1181.
+LaTeX Info: Redefining \. on input line 1181.
+LaTeX Info: Redefining \% on input line 1181.
  [37 <./images/./diagrams/persistence_part2.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1195--1202
+Underfull \hbox (badness 10000) in paragraph at lines 1194--1201
 
  []
 
-LaTeX Info: Redefining \sptext on input line 1202.
-LaTeX Info: Redefining \. on input line 1202.
-LaTeX Info: Redefining \% on input line 1202.
+LaTeX Info: Redefining \sptext on input line 1201.
+LaTeX Info: Redefining \. on input line 1201.
+LaTeX Info: Redefining \% on input line 1201.
 [38]
-<images/./diagrams/Dialogues_v2.0.drawio.png, id=690, 2240.37pt x 1367.1075pt>
+<images/./diagrams/Dialogues_v2.0.drawio.png, id=683, 2240.37pt x 1367.1075pt>
 File: images/./diagrams/Dialogues_v2.0.drawio.png Graphic file (type png)
 <use images/./diagrams/Dialogues_v2.0.drawio.png>
-Package pdftex.def Info: images/./diagrams/Dialogues_v2.0.drawio.png  used on input line 1203.
+Package pdftex.def Info: images/./diagrams/Dialogues_v2.0.drawio.png  used on input line 1202.
 (pdftex.def)             Requested size: 350.43935pt x 213.83948pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1207--1213
+Underfull \hbox (badness 10000) in paragraph at lines 1206--1212
 
  []
 
-LaTeX Info: Redefining \sptext on input line 1213.
-LaTeX Info: Redefining \. on input line 1213.
-LaTeX Info: Redefining \% on input line 1213.
+LaTeX Info: Redefining \sptext on input line 1212.
+LaTeX Info: Redefining \. on input line 1212.
+LaTeX Info: Redefining \% on input line 1212.
 [39 <./images/./diagrams/Dialogues_v2.0.drawio.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1254
+Underfull \hbox (badness 10000) in paragraph at lines 1220--1253
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1254
+Underfull \hbox (badness 10000) in paragraph at lines 1220--1253
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1254
+Underfull \hbox (badness 10000) in paragraph at lines 1220--1253
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1254
+Underfull \hbox (badness 10000) in paragraph at lines 1220--1253
 
  []
 
 
-Overfull \hbox (12.0219pt too wide) in paragraph at lines 1221--1254
+Overfull \hbox (12.0219pt too wide) in paragraph at lines 1220--1253
 \OT1/cmr/m/n/12 (\OT1/zi4/m/n/12 VRGrabbableCanvas\OT1/cmr/m/n/12 ), el acom-pa~namien-to sua-ve de la gu^^S^^Pa (\OT1/zi4/m/n/12 CompanionLazyFollow\OT1/cmr/m/n/12 ),
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1254
+Underfull \hbox (badness 10000) in paragraph at lines 1220--1253
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1221--1254
+Underfull \hbox (badness 10000) in paragraph at lines 1220--1253
 
  []
 
-LaTeX Info: Redefining \sptext on input line 1254.
-LaTeX Info: Redefining \. on input line 1254.
-LaTeX Info: Redefining \% on input line 1254.
+LaTeX Info: Redefining \sptext on input line 1253.
+LaTeX Info: Redefining \. on input line 1253.
+LaTeX Info: Redefining \% on input line 1253.
 [40]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1254.
-LaTeX Info: Redefining \. on input line 1254.
-LaTeX Info: Redefining \% on input line 1254.
+LaTeX Info: Redefining \sptext on input line 1253.
+LaTeX Info: Redefining \. on input line 1253.
+LaTeX Info: Redefining \% on input line 1253.
  [41]
-<images/./diagrams/VRay_Pointer.drawio.png, id=708, 2163.08125pt x 1252.68pt>
+<images/./diagrams/VRay_Pointer.drawio.png, id=701, 2163.08125pt x 1252.68pt>
 File: images/./diagrams/VRay_Pointer.drawio.png Graphic file (type png)
 <use images/./diagrams/VRay_Pointer.drawio.png>
-Package pdftex.def Info: images/./diagrams/VRay_Pointer.drawio.png  used on input line 1255.
+Package pdftex.def Info: images/./diagrams/VRay_Pointer.drawio.png  used on input line 1254.
 (pdftex.def)             Requested size: 350.43935pt x 202.93687pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1259--1265
+Underfull \hbox (badness 10000) in paragraph at lines 1258--1264
 
  []
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1265.
-LaTeX Info: Redefining \. on input line 1265.
-LaTeX Info: Redefining \% on input line 1265.
+LaTeX Info: Redefining \sptext on input line 1264.
+LaTeX Info: Redefining \. on input line 1264.
+LaTeX Info: Redefining \% on input line 1264.
  [42 <./images/./diagrams/VRay_Pointer.drawio.png>]
-LaTeX Info: Redefining \sptext on input line 1276.
-LaTeX Info: Redefining \. on input line 1276.
-LaTeX Info: Redefining \% on input line 1276.
+LaTeX Info: Redefining \sptext on input line 1275.
+LaTeX Info: Redefining \. on input line 1275.
+LaTeX Info: Redefining \% on input line 1275.
  [43]
-<images/sceneries.png, id=723, 1303.11844pt x 752.0597pt>
+<images/sceneries.png, id=716, 1303.11844pt x 752.0597pt>
 File: images/sceneries.png Graphic file (type png)
 <use images/sceneries.png>
-Package pdftex.def Info: images/sceneries.png  used on input line 1285.
+Package pdftex.def Info: images/sceneries.png  used on input line 1284.
 (pdftex.def)             Requested size: 350.43935pt x 202.24406pt.
-LaTeX Info: Redefining \sptext on input line 1290.
-LaTeX Info: Redefining \. on input line 1290.
-LaTeX Info: Redefining \% on input line 1290.
+LaTeX Info: Redefining \sptext on input line 1289.
+LaTeX Info: Redefining \. on input line 1289.
+LaTeX Info: Redefining \% on input line 1289.
  [44 <./images/sceneries.png>]
-LaTeX Info: Redefining \sptext on input line 1308.
-LaTeX Info: Redefining \. on input line 1308.
-LaTeX Info: Redefining \% on input line 1308.
- [45]
-<images/profiler_TFG2.png, id=737, 786.68906pt x 453.94594pt>
+Overfull \hbox (16.77133pt too wide) in paragraph at lines 1291--1291
+[]\OT1/cmr/bx/n/17.28 Pruebas de Ve-ri-fi-ca-ci^^Son y Va-li-da-ci^^Son, y An^^Sali-
+ []
+
+LaTeX Info: Redefining \sptext on input line 1307.
+LaTeX Info: Redefining \. on input line 1307.
+LaTeX Info: Redefining \% on input line 1307.
+[45]
+<images/profiler_TFG2.png, id=730, 786.68906pt x 453.94594pt>
 File: images/profiler_TFG2.png Graphic file (type png)
 <use images/profiler_TFG2.png>
-Package pdftex.def Info: images/profiler_TFG2.png  used on input line 1312.
+Package pdftex.def Info: images/profiler_TFG2.png  used on input line 1311.
 (pdftex.def)             Requested size: 350.43935pt x 202.21657pt.
-LaTeX Info: Redefining \sptext on input line 1323.
-LaTeX Info: Redefining \. on input line 1323.
-LaTeX Info: Redefining \% on input line 1323.
+LaTeX Info: Redefining \sptext on input line 1322.
+LaTeX Info: Redefining \. on input line 1322.
+LaTeX Info: Redefining \% on input line 1322.
  [46 <./images/profiler_TFG2.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1325--1331
+Underfull \hbox (badness 10000) in paragraph at lines 1324--1330
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1339--1346
+Underfull \hbox (badness 10000) in paragraph at lines 1338--1345
 
  []
 
-LaTeX Info: Redefining \sptext on input line 1346.
-LaTeX Info: Redefining \. on input line 1346.
-LaTeX Info: Redefining \% on input line 1346.
+LaTeX Info: Redefining \sptext on input line 1345.
+LaTeX Info: Redefining \. on input line 1345.
+LaTeX Info: Redefining \% on input line 1345.
 [47]
-<images/excel_cuestionarios.png, id=756, 1113.40968pt x 557.08125pt>
+<images/excel_cuestionarios.png, id=749, 778.40813pt x 755.82375pt>
 File: images/excel_cuestionarios.png Graphic file (type png)
 <use images/excel_cuestionarios.png>
-Package pdftex.def Info: images/excel_cuestionarios.png  used on input line 1352.
-(pdftex.def)             Requested size: 350.43935pt x 175.337pt.
+Package pdftex.def Info: images/excel_cuestionarios.png  used on input line 1351.
+(pdftex.def)             Requested size: 350.43935pt x 340.279pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1353.
-LaTeX Info: Redefining \. on input line 1353.
-LaTeX Info: Redefining \% on input line 1353.
+LaTeX Info: Redefining \sptext on input line 1352.
+LaTeX Info: Redefining \. on input line 1352.
+LaTeX Info: Redefining \% on input line 1352.
  [48]
-<images/seguimiento_misiones.png, id=766, 498.36188pt x 440.39531pt>
+LaTeX Info: Redefining \sptext on input line 1360.
+LaTeX Info: Redefining \. on input line 1360.
+LaTeX Info: Redefining \% on input line 1360.
+ [49 <./images/excel_cuestionarios.png>]
+<images/seguimiento_misiones.png, id=768, 498.36188pt x 440.39531pt>
 File: images/seguimiento_misiones.png Graphic file (type png)
 <use images/seguimiento_misiones.png>
-Package pdftex.def Info: images/seguimiento_misiones.png  used on input line 1364.
+Package pdftex.def Info: images/seguimiento_misiones.png  used on input line 1363.
 (pdftex.def)             Requested size: 350.43935pt x 309.68578pt.
 
-Underfull \vbox (badness 2293) has occurred while \output is active []
-
-LaTeX Info: Redefining \sptext on input line 1365.
-LaTeX Info: Redefining \. on input line 1365.
-LaTeX Info: Redefining \% on input line 1365.
- [49 <./images/excel_cuestionarios.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 1366--1371
+Underfull \hbox (badness 10000) in paragraph at lines 1365--1370
 
  []
 
-LaTeX Info: Redefining \sptext on input line 1376.
-LaTeX Info: Redefining \. on input line 1376.
-LaTeX Info: Redefining \% on input line 1376.
+LaTeX Info: Redefining \sptext on input line 1372.
+LaTeX Info: Redefining \. on input line 1372.
+LaTeX Info: Redefining \% on input line 1372.
 [50 <./images/seguimiento_misiones.png>]
-<images/informe_tabla.png, id=787, 821.31844pt x 707.64375pt>
+<images/informe_tabla.png, id=778, 821.31844pt x 707.64375pt>
 File: images/informe_tabla.png Graphic file (type png)
 <use images/informe_tabla.png>
-Package pdftex.def Info: images/informe_tabla.png  used on input line 1381.
+Package pdftex.def Info: images/informe_tabla.png  used on input line 1380.
 (pdftex.def)             Requested size: 350.43935pt x 301.93777pt.
-<images/informe_barras+Circulo.png, id=788, 875.52094pt x 962.84718pt>
-File: images/informe_barras+Circulo.png Graphic file (type png)
-<use images/informe_barras+Circulo.png>
-Package pdftex.def Info: images/informe_barras+Circulo.png  used on input line 1385.
-(pdftex.def)             Requested size: 350.43935pt x 385.3965pt.
-LaTeX Info: Redefining \sptext on input line 1386.
-LaTeX Info: Redefining \. on input line 1386.
-LaTeX Info: Redefining \% on input line 1386.
- [51 <./images/informe_tabla.png>]
-LaTeX Info: Redefining \sptext on input line 1388.
-LaTeX Info: Redefining \. on input line 1388.
-LaTeX Info: Redefining \% on input line 1388.
- [52 <./images/informe_barras+Circulo.png>]
-Cap\'{\i }tulo 4.
-[53
 
-]
-LaTeX Info: Redefining \sptext on input line 1421.
-LaTeX Info: Redefining \. on input line 1421.
-LaTeX Info: Redefining \% on input line 1421.
- [54]
-Underfull \hbox (badness 10000) in paragraph at lines 1431--1432
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1433--1436
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1437--1440
-
- []
-
-LaTeX Info: Redefining \sptext on input line 1440.
-LaTeX Info: Redefining \. on input line 1440.
-LaTeX Info: Redefining \% on input line 1440.
-[55]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \sptext on input line 1462.
-LaTeX Info: Redefining \. on input line 1462.
-LaTeX Info: Redefining \% on input line 1462.
- [56]
-LaTeX Info: Redefining \sptext on input line 1476.
-LaTeX Info: Redefining \. on input line 1476.
-LaTeX Info: Redefining \% on input line 1476.
- [57] [58]
-Overfull \hbox (8.61671pt too wide) in paragraph at lines 1484--1484
+LaTeX Info: Redefining \sptext on input line 1381.
+LaTeX Info: Redefining \. on input line 1381.
+LaTeX Info: Redefining \% on input line 1381.
+ [51]
+<images/informe_barras+Circulo.png, id=787, 875.52094pt x 962.84718pt>
+File: images/informe_barras+Circulo.png Graphic file (type png)
+<use images/informe_barras+Circulo.png>
+Package pdftex.def Info: images/informe_barras+Circulo.png  used on input line 1384.
+(pdftex.def)             Requested size: 350.43935pt x 385.3965pt.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \sptext on input line 1385.
+LaTeX Info: Redefining \. on input line 1385.
+LaTeX Info: Redefining \% on input line 1385.
+ [52 <./images/informe_tabla.png>]
+LaTeX Info: Redefining \sptext on input line 1387.
+LaTeX Info: Redefining \. on input line 1387.
+LaTeX Info: Redefining \% on input line 1387.
+ [53 <./images/informe_barras+Circulo.png>]
+Cap\'{\i }tulo 4.
+[54
+
+]
+LaTeX Info: Redefining \sptext on input line 1420.
+LaTeX Info: Redefining \. on input line 1420.
+LaTeX Info: Redefining \% on input line 1420.
+ [55]
+Underfull \hbox (badness 10000) in paragraph at lines 1430--1431
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1432--1435
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1436--1439
+
+ []
+
+LaTeX Info: Redefining \sptext on input line 1439.
+LaTeX Info: Redefining \. on input line 1439.
+LaTeX Info: Redefining \% on input line 1439.
+[56]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \sptext on input line 1461.
+LaTeX Info: Redefining \. on input line 1461.
+LaTeX Info: Redefining \% on input line 1461.
+ [57]
+LaTeX Info: Redefining \sptext on input line 1475.
+LaTeX Info: Redefining \. on input line 1475.
+LaTeX Info: Redefining \% on input line 1475.
+ [58] [59]
+Overfull \hbox (8.61671pt too wide) in paragraph at lines 1483--1483
 \OT1/cmr/m/n/12 Spec-trum Di-sor-der: An Evidence-Based Sys-te-ma-tic Re-view'', \OT1/cmr/m/it/12 Sen-sors\OT1/cmr/m/n/12 , vol. 18,
  []
 
-[59
+
+Overfull \hbox (1.50119pt too wide) in paragraph at lines 1483--1483
+[]\OT1/cmr/m/n/12 iMotions, \OT1/cmr/m/it/12 Brain Po-wer - Au-tism Sup-port with Af-fec-ti-va\OT1/cmr/m/n/12 , [][]$\OT1/zi4/m/n/12 https : / / imotions .
+ []
+
+[60
 
 
 ]
-LaTeX Info: Redefining \sptext on input line 1488.
-LaTeX Info: Redefining \. on input line 1488.
-LaTeX Info: Redefining \% on input line 1488.
- [60] (memory.aux
+LaTeX Info: Redefining \sptext on input line 1487.
+LaTeX Info: Redefining \. on input line 1487.
+LaTeX Info: Redefining \% on input line 1487.
+ [61] (memory.aux
 LaTeX Info: Redefining \sptext on input line 12.
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
@@ -1937,43 +1949,28 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `memory.out' has not changed.
-(rerunfilecheck)             Checksum: DE0A316F276BE4E1CE6BD73A98B0EBD2;15177.
+(rerunfilecheck)             Checksum: E82102A02D0CA0BADEDE997353E16693;15284.
 Package logreq Info: Writing requests to 'memory.run.xml'.
 \openout1 = `memory.run.xml'.
 
  )
 (\end occurred inside a group at level 2)
 
-### semi simple group (level 2) entered at line 626 (\begingroup)
+### semi simple group (level 2) entered at line 625 (\begingroup)
 ### semi simple group (level 1) entered at line 427 (\begingroup)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 37649 strings out of 467871
- 725588 string characters out of 5418376
- 1623773 words of memory out of 5000000
- 65711 multiletter control sequences out of 15000+600000
- 641612 words of font info for 89 fonts, out of 8000000 for 9000
+ 37653 strings out of 467871
+ 726254 string characters out of 5418376
+ 1625099 words of memory out of 5000000
+ 65716 multiletter control sequences out of 15000+600000
+ 639709 words of font info for 80 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  98i,12n,108p,873b,2352s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-pdfTeX warning (dest): name{Hfootnote.5} has been referenced but does not exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{Hfootnote.4} has been referenced but does not exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{Hfootnote.3} has been referenced but does not exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{Hfootnote.2} has been referenced but does not exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{Hfootnote.1} has been referenced but does not exist, replaced by a fixed one
-
- <C:\Users\josec\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/inconsolata/Inconsolata-zi4r.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.pfb>
-Output written on memory.pdf (72 pages, 4227180 bytes).
+ <C:\Users\josec\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/inconsolata/Inconsolata-zi4r.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/josec/AppData/Local/Programs/MiKTeX/fonts/type1/urw/bookman/ubkd8a.pfb>
+Output written on memory.pdf (73 pages, 4118553 bytes).
 PDF statistics:
- 971 PDF objects out of 1000 (max. 8388607)
- 255 named destinations out of 1000 (max. 500000)
+ 973 PDF objects out of 1000 (max. 8388607)
+ 256 named destinations out of 1000 (max. 500000)
  544 words of extra memory for PDF output out of 10000 (max. 10000000)
 
